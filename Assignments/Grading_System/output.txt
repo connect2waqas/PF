@@ -1,0 +1,9 @@
+PS C:\Users\ztech.pk\OneDrive\Desktop\C++ Programming\Assignments\Grading_System> g++ grad.cpp
+PS C:\Users\ztech.pk\OneDrive\Desktop\C++ Programming\Assignments\Grading_System> ./a.exe
+Enter marks For Math: 85
+Enter marks For Programming: 42
+Enter Marks For Statistics: 21
+Enter Marks For Culculus: 95
+Enter Marks For DLD: 49
+You got Grade: C
+PS C:\Users\ztech.pk\OneDrive\Desktop\C++ Programming\Assignments\Grading_System>

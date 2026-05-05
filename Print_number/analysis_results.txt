@@ -1,0 +1,14 @@
+=============================================
+           FILE ANALYSIS RESULTS            
+=============================================
+
+FILE STATISTICS:
+----------------
+Total Characters:   176
+Total Words:        23
+Total Lines:        4
+
+TOP 5 MOST FREQUENT WORDS:
+-------------------------
+Word                Frequency
+-------------------- ----------
